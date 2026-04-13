@@ -12,3 +12,6 @@ readme = "README.md"
 requires-python = ">=3.9"
 authors = [{name = "Marco Kliem"}]
 dependencies = []
+
+[tool.setuptools.packages.find]
+where = ["src"]
